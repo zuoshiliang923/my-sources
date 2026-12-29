@@ -2,7 +2,7 @@
       { "name": "优质资源","url": "https://api.yzzy-api.com/inc/apijson.php"},
     {"key":"guangsu","name":"光速资源","type":1,"api":"https://api.guangsuapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"haohua","name":"豪华资源","type":1,"api":"https://hhzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
-      {"name": "优质资源", "url": "https://api.yzzy-api.com/inc/apijson.php" },
+      {"key":"haohua","name": "优质资源", "url": "https://api.yzzy-api.com/inc/apijson.php" },
    
   ],
   "lives": [
@@ -12,4 +12,5 @@
   ]
 }
 
- 
+  
+
