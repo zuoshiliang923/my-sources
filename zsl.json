@@ -1,7 +1,5 @@
 {
   "sites": [
-    {"key":"haohua","name":"豪华资源","type":1,"api":"https://hhzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
-    {"key":"liangzi","name":"量子资源","type":1,"api":"https://cj.lziapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"baofeng","name":"暴风资源","type":1,"api":"https://bfzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"huya","name":"虎牙资源","type":1,"api":"https://www.huyaapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"dytt","name":"电影天堂","type":1,"api":"https://caiji.dyttzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
