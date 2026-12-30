@@ -1,12 +1,22 @@
 { "sites": [
       {"key":"youzhi","name":"优质资源","type":1,"api":"https://api.yzzy-api.com/inc/apijson.php","searchable":1,"quickSearch":1,"filterable":1},
     {"key":"guangsu","name":"光速资源","type":1,"api":"https://api.guangsuapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
-    {"key":"haohua","name":"豪华资源","type":1,"api":"https://hhzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1}
+    {"key":"haohua","name":"豪华资源","type":1,"api":"https://hhzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+      {"key":"liangzi","name":"量子资源","type":1,"api":"https://cj.lziapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"baofeng","name":"暴风资源","type":1,"api":"https://bfzyapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"huya","name":"虎牙资源","type":1,"api":"https://www.huyaapi.com/api.php/provide/vod","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"dytt","name":"电影天堂","type":1,"api":"shturl.cc/zELC4YY0XTNoN2Sx5UNvqHohYo1BESlRF1gal","searchable":1,"quickSearch":1,"filterable":1},
+    {"key":"jisu","name":"极速资源","type":1,"api":"shturl.cc/Efr7LmcQE91wrWVeS2IBbOpBolFlQ","searchable":1,"quickSearch":1,"filterable":1}
    
   ],
   "lives": [
     {"name":"央视卫视港澳台","type":0,"url":"https://iptv-zb-zy.pages.dev/output/ipv4/result.m3u","playerType":1},
-    {"name":"央视卫视","type":0,"url":"https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8","playerType":1}
+    {"name":"央视卫视","type":0,"url":"https://raw.githubusercontent.com/best-fan/iptv-sources/master/cn_all.m3u8","playerType":1},
+        {"name":"韩国频道","type":0,"url":"https://iptv-org.github.io/iptv/countries/kr.m3u","playerType":1},
+    {"name":"美国频道","type":0,"url":"https://iptv-org.github.io/iptv/countries/us.m3u","playerType":1},
+    {"name":"日本频道","type":0,"url":"https://iptv-org.github.io/iptv/countries/jp.m3u","playerType":1},
+    {"name":"台湾频道","type":0,"url":"https://iptv-org.github.io/iptv/countries/tw.m3u","playerType":1},
+    {"name":"英国频道","type":0,"url":"https://iptv-org.github.io/iptv/countries/uk.m3u","playerType":1}
     
   ]
 }
